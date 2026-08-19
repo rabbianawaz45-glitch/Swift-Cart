@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+      .main {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100vh;
+        width: 100%;
+      }
+      .card {
+        background-color: orangered;
+        height: 500px;
+        width: 400px;
+        box-shadow: 0px 0px 12px rgba(249, 76, 2, 0.568);
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+      }
+      .username {
+        margin-bottom: 20px;
+        height: 30px;
+        width: 200px;
+        border-radius: 15px;
+        padding: 5px 10px;
+        border: 1px solid orangered;
+        color: orangered;
+      }
+      #password {
+        height: 30px;
+        width: 206px;
+        border-radius: 15px;
+        padding: 5px 10px;
+        border: 1px solid orangered;
+      }
+      .bottom {
+        height: 400px;
+        width: 300px;
+        box-shadow: 0px 0px 12px rgba(249, 76, 2, 0.568);
+        border-radius: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 50px;
+        background-color: white;
+      }
+      #log {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 40px;
+        width: 90px;
+        border-radius: 15px;
+        background-color: orangered;
+        color: white;
+        padding: 5px 10px;
+      }
+      #log a {
+        text-decoration: none;
+        color: white;
+        font-weight: bolder;
+        font-size: large;
+      }
+      @media (max-width: 480px) {
+        .main {
+          padding: 1rem;
+        }
+
+        .card {
+          width: 100%;
+          height: auto;
+          min-height: 500px;
+          padding: 1rem;
+        }
+
+        .bottom {
+          width: 100%;
+          height: auto;
+          min-height: 400px;
+          padding: 1.5rem 1rem;
+        }
+
+        .username,
+        #password {
+          width: 100%;
+          max-width: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <div class="card">
+        <div class="bottom">
+          <h1 style="color: orangered">Login</h1>
+          <div class="form">
+          <form class="form">
+            <label for="username" style="color: orangered">Username</label>
+            <input
+              type="text"
+              placeholder="Enter your Username"
+              class="username"
+              required="required"
+            /><br />
+            <label for="password" style="color: orangered">Password</label>
+            <input
+              type="password"
+              name=""
+              id="password"
+              placeholder="Enter Password"
+              required
+            />
+          </div>
+          <button type="submit" id="log"> Login</a></button>
+        </form> </div>
+      </div>
+    </div>
+    <script>
+     
+     document.querySelector("form").addEventListener("submit", function(e){
+      e.preventDefault();
+      if(this.checkValidity()){
+        window.location.href= "file:///C:/Users/User/Desktop/Web%20Dev/SwiftCart/index.html"
+
+      }
+      })
+    </script>
+  </body>
+</html>
